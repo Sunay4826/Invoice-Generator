@@ -1,0 +1,23 @@
+{
+  "name": "invoice-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.3.1",
+    "@prisma/extension-accelerate": "^1.2.0",
+    "dotenv": "^16.6.1",
+    "hono": "^4.7.2"
+  },
+  "devDependencies": {
+    "prisma": "^6.3.1",
+    "wrangler": "^4.52.4"
+  }
+}
