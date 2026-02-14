@@ -4,3 +4,6 @@ dist
 .env
 frontend/.env
 backend/.env
+
+backend/.wrangler/
+backend/.dev.vars
